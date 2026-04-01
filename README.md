@@ -4,8 +4,8 @@ A full-stack social media app built for the **3W Full Stack Internship Assignmen
 Inspired by the TaskPlanet Social Feed UI.
 
 ## 🚀 Live Demo
-- **Frontend:** https://your-app.vercel.app  
-- **Backend:** https://your-api.onrender.com  
+- **Frontend:** https://mini-social-post-application-eight.vercel.app/
+- **Backend:** https://socialorbit-api.onrender.com
 
 ---
 
