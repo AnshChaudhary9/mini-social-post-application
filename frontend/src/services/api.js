@@ -1,7 +1,9 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.MODE === 'development' ? 'http://localhost:5000/api' : '/api',
+  baseURL: import.meta.env.MODE === 'production' 
+    ? 'https://socialorbit-api.onrender.com/api' 
+    : 'http://localhost:5000/api',
 });
 
 // Add a request interceptor to include the JWT token
